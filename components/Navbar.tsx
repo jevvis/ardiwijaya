@@ -10,6 +10,7 @@ const mainLinkKeys = [
   { key: 'nav.education', id: 'education', href: '/#education' },
   { key: 'nav.work', id: 'work', href: '/#work' },
   { key: 'nav.community', id: 'community', href: '/#community' },
+  { key: 'nav.awards', id: 'awards', href: '/#awards' },
   { key: 'nav.skills', id: 'skills', href: '/#skills' },
 ]
 

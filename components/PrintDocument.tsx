@@ -20,7 +20,7 @@ const OSW = 'var(--font-oswald), Impact, sans-serif'
 const BNI_IMG = ['/galeri/work-1-1.jpg', '/galeri/work-1-2.jpg', '/galeri/work-1-3.jpg', '/galeri/work-1-4.jpg', '/galeri/work-1-5.jpg']
 const WED_IMG = ['/galeri/proj-1-1.jpg', '/galeri/proj-1-2.jpg', '/galeri/proj-1-3.jpg', '/galeri/proj-1-4.jpg', '/galeri/proj-1-5.jpg']
 
-const TOTAL = 9
+const TOTAL = 10
 const PH = '209.6mm'
 
 function Waves({ c, o }: { c: string; o: number }) {
@@ -193,8 +193,26 @@ export default function PrintDocument() {
         </div>
       </Page>
 
-      {/* 8 keahlian */}
-      <Page n={8} bg={NAVY} color="#fff" waves={{ c: SKY, o: 0.1 }} footer="#7fa6d8">
+      {/* 8 sertifikat */}
+      <Page n={8} bg={PAPER} waves={{ c: BLUE, o: 0.07 }}>
+        <Tag>{t('awards.label')}</Tag>
+        <Big size="30pt">{t('awards.title')}</Big>
+        <div style={{ marginTop: '7mm', display: 'grid', gridTemplateColumns: 'repeat(5, 1fr)', gap: '4mm' }}>
+          {[1, 2, 3, 4, 5].map((n) => (
+            <div key={n}>
+              <div style={{ background: '#fff', border: `0.4mm solid ${PAPER}`, borderRadius: '3mm', padding: '2mm', height: '62mm', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={`/galeri/cert-${n}.jpg`} alt="" style={{ maxWidth: '100%', maxHeight: '100%', objectFit: 'contain' }} />
+              </div>
+              <p style={{ fontSize: '8.4pt', fontWeight: 700, marginTop: '2.5mm', lineHeight: 1.3 }}>{t(`award.${n}.title`)}</p>
+              <p style={{ fontSize: '7.4pt', color: MUTED, marginTop: '1mm', lineHeight: 1.35 }}>{t(`award.${n}.issuer`)} · {t(`award.${n}.year`)}</p>
+            </div>
+          ))}
+        </div>
+      </Page>
+
+      {/* 9 keahlian */}
+      <Page n={9} bg={NAVY} color="#fff" waves={{ c: SKY, o: 0.1 }} footer="#7fa6d8">
         <Tag c={SKY}>{t('skills.label')}</Tag>
         <Big c="#fff" size="36pt">{t('skills.title')}</Big>
         <div style={{ marginTop: '8mm', display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '6mm' }}>
@@ -217,11 +235,11 @@ export default function PrintDocument() {
             </div>
           ))}
         </div>
-        <p style={{ marginTop: '5mm', fontSize: '9.5pt', color: '#cfe0f7' }}><b style={{ color: SKY }}>Microsoft Office</b></p>
+        <p style={{ marginTop: '5mm', fontSize: '9.5pt', color: '#cfe0f7' }}><b style={{ color: SKY }}>Microsoft Office</b> · Word · Excel · PowerPoint</p>
       </Page>
 
-      {/* 9 kontak */}
-      <Page n={9} bg={BLUE} color="#fff" waves={{ c: '#fff', o: 0.12 }} footer="#cfe0ff">
+      {/* 10 kontak */}
+      <Page n={10} bg={BLUE} color="#fff" waves={{ c: '#fff', o: 0.12 }} footer="#cfe0ff">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/profile.png" alt="" style={{ position: 'absolute', right: '10mm', bottom: 0, height: '130mm', width: 'auto' }} />
         <Tag c="#cfe0ff">{t('contact.label')}</Tag>

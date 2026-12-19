@@ -4,6 +4,7 @@ import WorkGallery, { ProjectGallery } from '@/components/WorkGallery'
 import {
   AboutSection,
   EducationSection,
+  AwardsSection,
   SkillsSection,
   PersonalSkillsSection,
 } from '@/components/Sections'
@@ -28,6 +29,9 @@ export default function Home() {
       </FadeInSection>
       <FadeInSection>
         <ProjectGallery />
+      </FadeInSection>
+      <FadeInSection>
+        <AwardsSection />
       </FadeInSection>
       <FadeInSection>
         <SkillsSection />

@@ -1140,7 +1140,11 @@ export function AwardsSection() {
   const [activeAwardIndex, setActiveAwardIndex] = useState(0)
 
   const certificationsList = [
-    { id: 1, image: '/galeri/work-1-1.jpg' as string | undefined, file: undefined as string | undefined },
+    { id: 1, image: '/galeri/cert-1.jpg' as string | undefined, file: undefined as string | undefined },
+    { id: 2, image: '/galeri/cert-2.jpg' as string | undefined, file: undefined as string | undefined },
+    { id: 3, image: '/galeri/cert-3.jpg' as string | undefined, file: undefined as string | undefined },
+    { id: 4, image: '/galeri/cert-4.jpg' as string | undefined, file: undefined as string | undefined },
+    { id: 5, image: '/galeri/cert-5.jpg' as string | undefined, file: undefined as string | undefined },
   ].map((c) => ({
     ...c,
     title: t(`award.${c.id}.title`),
